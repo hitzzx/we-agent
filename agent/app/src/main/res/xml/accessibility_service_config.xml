@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对齐个微版 WorkTool 4.3.9.8 的无障碍配置：
+     eventTypes=all / flags=0x43 / notificationTimeout=100
+     / canRetrieveWindowContent / canPerformGestures / canTakeScreenshot
+     且不做 packageNames 过滤（业务侧 WechatMessageObserver 已按包名判断）。 -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_desc"
+    android:accessibilityEventTypes="typeAllMask"
+    android:accessibilityFlags="flagDefault|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:accessibilityFeedbackType="feedbackAllMask"
+    android:notificationTimeout="100"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canTakeScreenshot="true" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">weAgent</string>
+    <string name="service_label">weAgent 小号助理</string>
+    <string name="accessibility_desc">个人微信小号自动通过好友、消息上报与远程代发。配合自建 wechat-echo 服务使用。</string>
+</resources>
